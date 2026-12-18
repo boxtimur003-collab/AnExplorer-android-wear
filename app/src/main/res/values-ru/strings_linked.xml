@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="linked_devices">Связанные устройства</string>
+    <string name="linked_devices_empty">Связанных устройств пока нет. Когда вы отправляете файл, выбранное устройство запоминается и в следующий раз показывается первым.</string>
+    <string name="linked_devices_forget_title">Забыть «%1$s»?</string>
+    <string name="linked_devices_forget">Забыть</string>
+    <string name="linked_devices_clear_all">Очистить все</string>
+    <string name="pref_reset_title">Сбросить настройки</string>
+    <string name="pref_reset_summary">Вернуть настройки по умолчанию и забыть связанные устройства. PIN-код сохраняется.</string>
+    <string name="pref_reset_confirm">Сбросить все настройки и забыть связанные устройства?</string>
+    <string name="pref_reset_done">Настройки сброшены</string>
+    <string name="pref_lifetime_title">Сделать подписку вечной</string>
+    <string name="pref_lifetime_summary">Подписка: не вечная</string>
+    <string name="pref_lifetime_active">Подписка: вечная</string>
+    <string name="pref_lifetime_done">Подписка теперь вечная</string>
+</resources>

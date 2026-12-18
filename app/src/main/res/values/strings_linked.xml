@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="linked_devices">Linked devices</string>
+    <string name="linked_devices_empty">No linked devices yet. When you send a file, the target you choose is remembered and shown first next time.</string>
+    <string name="linked_devices_forget_title">Forget %1$s?</string>
+    <string name="linked_devices_forget">Forget</string>
+    <string name="linked_devices_clear_all">Clear all</string>
+    <string name="pref_reset_title">Reset settings</string>
+    <string name="pref_reset_summary">Restore default settings and forget linked devices. PIN is kept.</string>
+    <string name="pref_reset_confirm">Reset all settings and forget linked devices?</string>
+    <string name="pref_reset_done">Settings reset</string>
+    <string name="pref_lifetime_title">Make subscription lifetime</string>
+    <string name="pref_lifetime_summary">Subscription: not lifetime</string>
+    <string name="pref_lifetime_active">Subscription: lifetime</string>
+    <string name="pref_lifetime_done">Subscription is now lifetime</string>
+</resources>
