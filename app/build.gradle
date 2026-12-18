@@ -82,6 +82,8 @@ android {
     packagingOptions {
         exclude 'META-INF/LICENSE'
         exclude 'META-INF/DEPENDENCIES'
+        // NDK r23+ has no arm-linux-androideabi-strip, which AGP 3.6 needs
+        doNotStrip '**/*.so'
     }
     lintOptions {
         abortOnError false
